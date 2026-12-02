@@ -1,116 +1,22 @@
 {
   "version": 2,
-  "updated": "2026-11-28",
+  "updated": "2026-12-02",
   "games": [
     {
-      "id": "BLUS30127",
-      "name": "جي تي إيه 4",
-      "name_en": "Grand Theft Auto IV",
-      "image": "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg",
-      "screenshots": [
-        "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg"
-      ],
-      "size": 52428800,
-      "version": "1.2",
-      "url": "https://www.mediafire.com/file/r64e5iotnswu9l1/x_w0y.GTA4%252BDLC.Arabic.zip/file",
-      "install_path": "dev_hdd0/game/BLUS30127",
-      "category": "أكشن",
-      "translator": "ikrp",
-      "description": "تعريب كامل للقوائم والترجمة والحوارات مع دعم الإضافات DLC.",
-      "notes": "يتطلب تحديث اللعبة 1.04 أو أعلى.",
-      "completion": 100,
-      "min_game_version": "01.04"
-    },
-    {
-      "id": "BLUS30418",
-      "name": "ريد ديد ريدمبشن",
-      "name_en": "Red Dead Redemption",
-      "image": "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg",
-      "screenshots": [
-        "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg",
-        "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg"
-      ],
-      "size": 73400320,
-      "version": "1.0",
-      "url": "https://download1324.mediafire.com/lj1xslspdosgt9sOGEIvpBrwP2J3q_Bp07Mvuu8omsUdaygmGnZ7dQld2bzn_DhOKFW8N-xn7s4jc8WSpxmsK-_IQYPnxldoSRC6OLciC5-mamd3AhnfxFviQ-kYe30bM7jnqmuyrbONv7mWX79KXNtMVJOdPVtyBfyzDpsAFFBqsg/r64e5iotnswu9l1/x_w0y.GTA4%2BDLC.Arabic.zip",
-      "install_path": "dev_hdd0/game/BLUS30418",
-      "category": "أكشن",
-      "translator": "ikrp",
-      "description": "تعريب القوائم والترجمة الكاملة للقصة.",
-      "notes": "ثبّت اللعبة أولاً ثم التعريب.",
-      "completion": 95,
-      "min_game_version": "01.00"
-    },
-    {
-      "id": "BLUS30443",
-      "name": "ذا لاست أوف أس",
-      "name_en": "The Last of Us",
-      "image": "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg",
-      "screenshots": [
-        "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg"
-      ],
-      "size": 104857600,
-      "version": "2.1",
-      "url": "https://download1324.mediafire.com/lj1xslspdosgt9sOGEIvpBrwP2J3q_Bp07Mvuu8omsUdaygmGnZ7dQld2bzn_DhOKFW8N-xn7s4jc8WSpxmsK-_IQYPnxldoSRC6OLciC5-mamd3AhnfxFviQ-kYe30bM7jnqmuyrbONv7mWX79KXNtMVJOdPVtyBfyzDpsAFFBqsg/r64e5iotnswu9l1/x_w0y.GTA4%2BDLC.Arabic.zip",
-      "install_path": "dev_hdd0/game/BLUS30443",
-      "category": "مغامرات",
-      "translator": "ikrp",
-      "description": "ترجمة عربية للحوارات والقوائم والملاحظات داخل اللعبة.",
-      "notes": "يعمل مع النسخة 1.08.",
-      "completion": 100,
-      "min_game_version": "01.08"
-    },
-    {
-      "id": "BLUS30591",
-      "name": "أنشارتد 2",
-      "name_en": "Uncharted 2 Among Thieves",
+      "id": "BLUS30281",
+      "name": "مافيا 2: نسخة المخرج",
+      "name_en": "Mafia II Director's Cut",
       "image": "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg",
       "screenshots": [],
-      "size": 31457280,
+      "size": 0,
       "version": "1.0",
-      "url": "https://download1324.mediafire.com/lj1xslspdosgt9sOGEIvpBrwP2J3q_Bp07Mvuu8omsUdaygmGnZ7dQld2bzn_DhOKFW8N-xn7s4jc8WSpxmsK-_IQYPnxldoSRC6OLciC5-mamd3AhnfxFviQ-kYe30bM7jnqmuyrbONv7mWX79KXNtMVJOdPVtyBfyzDpsAFFBqsg/r64e5iotnswu9l1/x_w0y.GTA4%2BDLC.Arabic.zip",
-      "install_path": "dev_hdd0/game/BLUS30591",
-      "category": "مغامرات",
-      "translator": "ikrp",
-      "description": "تعريب الترجمة النصية فقط.",
-      "notes": "",
-      "completion": 80,
-      "min_game_version": "01.00"
-    },
-    {
-      "id": "BLUS30800",
-      "name": "فيفا 14",
-      "name_en": "FIFA 14",
-      "image": "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg",
-      "screenshots": [
-        "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg"
-      ],
-      "size": 20971520,
-      "version": "1.5",
-      "url": "https://download1324.mediafire.com/lj1xslspdosgt9sOGEIvpBrwP2J3q_Bp07Mvuu8omsUdaygmGnZ7dQld2bzn_DhOKFW8N-xn7s4jc8WSpxmsK-_IQYPnxldoSRC6OLciC5-mamd3AhnfxFviQ-kYe30bM7jnqmuyrbONv7mWX79KXNtMVJOdPVtyBfyzDpsAFFBqsg/r64e5iotnswu9l1/x_w0y.GTA4%2BDLC.Arabic.zip",
-      "install_path": "dev_hdd0\\game\\BLUS30800",
-      "category": "رياضة",
-      "translator": "ikrp",
-      "description": "قوائم عربية وتعليق نصي.",
-      "notes": "مثال على مسار بصيغة الشرطة المعكوسة، التطبيق يحوّلها تلقائياً.",
-      "completion": 90,
-      "min_game_version": "01.00"
-    },
-    {
-      "id": "BLES01234",
-      "name": "كول أوف ديوتي بلاك أوبس 2",
-      "name_en": "Call of Duty Black Ops II",
-      "image": "https://romspure.cc/wp-content/uploads/2020/05/1589203984-5fa4b332-54d5-4fa1-bf32-d6a3472fcf1e.jpg",
-      "screenshots": [],
-      "size": 41943040,
-      "version": "1.1",
-      "url": "https://download1324.mediafire.com/lj1xslspdosgt9sOGEIvpBrwP2J3q_Bp07Mvuu8omsUdaygmGnZ7dQld2bzn_DhOKFW8N-xn7s4jc8WSpxmsK-_IQYPnxldoSRC6OLciC5-mamd3AhnfxFviQ-kYe30bM7jnqmuyrbONv7mWX79KXNtMVJOdPVtyBfyzDpsAFFBqsg/r64e5iotnswu9l1/x_w0y.GTA4%2BDLC.Arabic.zip",
-      "install_path": "dev_hdd0/GAMES/BLES01234",
+      "url": "https://www.mediafire.com/file/hxz65tytelv3x5j/darkspacemafia2.zip/file",
+      "install_path": "dev_hdd0/game",
       "category": "أكشن",
-      "translator": "ikrp",
-      "description": "تعريب الحملة والقوائم.",
-      "notes": "مثال على مسار داخل مجلد GAMES.",
-      "completion": 70,
+      "translator": "محمد حسين",
+      "description": "اللعبة كاملة مع الإضافات.",
+      "notes": "يعمل مع أي إصدار للعبة.",
+      "completion": 100,
       "min_game_version": "01.00"
     }
   ]
